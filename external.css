@@ -1,0 +1,26 @@
+
+header{
+
+border: 8px;
+    background-color: navy;
+    color: rgba(6, 6, 7, 0.614);
+padding: 70px;
+word-spacing: 50px;
+margin: 3;
+}
+body{
+    margin: 3;
+background-color: rgb(129, 232, 239);
+color: rgb(168, 80, 26);
+H2{ text-align: center;
+}
+ol{
+font-size:larger;
+   text-align: left; 
+}
+#P1{
+    color: rgb(69, 12, 127);
+
+}
+#P2{color: rgb(148, 6, 6);}
+}
